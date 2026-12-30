@@ -1,0 +1,36 @@
+{
+	"name": "tldraw-agent",
+	"version": "0.0.0",
+	"private": true,
+	"homepage": "https://tldraw.dev",
+	"license": "MIT",
+	"author": {
+		"name": "tldraw GB Ltd.",
+		"email": "hello@tldraw.com"
+	},
+	"type": "module",
+	"scripts": {
+		"build": "vite build",
+		"dev": "vite",
+		"preview": "vite preview",
+		"export-response-schemas": "tsx scripts/export-response-schemas.mts"
+	},
+	"dependencies": {
+		"@tldraw/sync": "^4.5.7",
+		"@tldraw/tlschema": "^4.5.7",
+		"react": "^19.2.1",
+		"react-dom": "^19.2.1",
+		"react-markdown": "^10.1.0",
+		"tldraw": "^4.5.7",
+		"zod": "^4.1.8"
+	},
+	"devDependencies": {
+		"@types/node": "^22.10.0",
+		"@types/react": "^19.2.7",
+		"@types/react-dom": "^19.2.3",
+		"@vitejs/plugin-react-swc": "^3.10.2",
+		"tsx": "^4.19.4",
+		"typescript": "^5.8.3",
+		"vite": "^7.0.1"
+	}
+}
